@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather APP</title>
+  <style>
+    .current{
+      font-weight: bolder;
+      color: #113ef4;
+    }
+
+    div{
+      text-align: center;
+      font-size: 22px;
+      padding: 12px;
+    }
+    button {
+      color: #fff;
+      background-color: #113ef4;
+      font-size: 18px;
+      display: block;
+      margin: 0 auto 28px auto ;
+      border-radius: 28px;
+      padding: 20px 16px;
+      border: 1px solid;
+      transition: 200ms ease-in-out;
+    }
+    button:hover{
+      cursor: pointer;
+      color: #113ef4;
+      background-color: #fff;
+      border-color: #113ef4;
+      transition: 200ms ease-in-out;
+    }
+    .days{
+      font-weight: bold;
+      font-size: 18px;
+      background-color: #fff;
+    }
+    .days:hover{
+      background-color:#c6cffb1a ;
+    }
+    .temperature{
+      font-weight: lighter;
+      font-size: 18px;
+      color: #686767ee;
+    }  
+    .single{
+      font-weight: bolder;
+    }
+    .first{
+      color: black;
+    }
+    .name{
+      text-align: center;
+      font-size: 15px;
+      color: #686767;
+      padding: 0;
+    }
+    .number{
+      font-weight: lighter;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    🌨️
+  </div>
+
+  <div class="current">
+      Currently 19&deg;C in South Africa, Gauteng
+  <div class="first">
+    <span class="number">13&deg;</span> /<span class="single">22&deg;</span> 
+   </div>
+  </div>
+  <div class="days">
+    ☁️Tomorrow
+    <div class="temperature">
+      13&deg; / 26&deg;
+    </div>
+   </div>
+  <div class="days">
+    🌨️Thu
+    <div class="temperature" >
+      15&deg; / 24&deg;
+    </div>
+    </div>
+  <div class="days"> 
+    🌤️Fri
+    <div class="temperature" >
+      14&deg; / 28&deg;
+    </div>
+     </div>
+  <button>
+    Change City
+  </button>
+  <div class="name">
+    Coded by Tshepang Tontjane 
+  </div>
+  <script>
+     function changeNow () {
+    let countryName = prompt (" What country do you live in? ");
+    let tempreture = prompt (" What tempareture is it? ");
+
+if ( tempareture <= "13"){
+   let h1 = document.querySelector("h1");
+  h1.innerHTML = "😒<br/> currently " + tempareture + " in" + countryName; }
+  else{
+    let h1 = document.querySelector("h1");
+    h1.innerHTML = "😊<br/> currently" + tempreture + " in " + countryName;
+  }
+  }
+ 
+let changeButton = document.querySelector(" button");
+changeButton.addEventListener("click", changeNow);
+
+  </script>
+</body>
+</html>
